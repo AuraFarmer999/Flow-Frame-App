@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">FlowFrame</string>
+    <string name="tab_convert">Convert</string>
+    <string name="tab_live_play">Live Play</string>
+    <string name="tab_workflow">Workflow</string>
+    <string name="pick_video">Pick Video</string>
+    <string name="browse_files">Browse Files</string>
+    <string name="convert_start">Interpolate Video</string>
+    <string name="convert_cancel">Cancel</string>
+    <string name="save_to_device">Save to Movies</string>
+    <string name="share_video">Share</string>
+    <string name="allow_144_label">Allow 144 on any device</string>
+    <string name="burn_watermark_label">Burn watermark into exported video</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "FlowFrame",
+  "description": "On-device GPU motion-compensated video frame rate booster (60/90/120/144 fps) and live interpolation player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
